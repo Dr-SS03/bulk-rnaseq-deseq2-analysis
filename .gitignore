@@ -1,0 +1,31 @@
+# R session artifacts
+.Rhistory
+.RData
+.Rproj.user/
+*.Rproj
+
+# Large output files (not tracked — regenerate by running scripts)
+results/*.csv
+results/*.txt
+results/*.rds
+# figures ARE tracked — real results from the analysis
+# figures/*.png
+
+# Keep README placeholders in results/ and figures/
+!results/README.md
+!figures/README.md
+
+# Data files (download instructions in data/README.md)
+data/*.rds
+data/*.csv
+data/*.txt
+data/*.gz
+
+# OS artifacts
+.DS_Store
+Thumbs.db
+
+# Temp files
+*.tmp
+*.bak
+*~
